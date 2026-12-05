@@ -2,4 +2,3 @@ Rencana latihan
   1. Menggambar skema topologi jaringan lokal sederhana dan mengidentifikasi fungsi tiap perangkat kerasnya (Router, Switch, dan kabel UTP).
   2. Mengerjakan latihan perhitungan subnetting IPv4 dasar untuk membagi satu jaringan besar menjadi beberapa jaringan kecil.
   3. Mempraktikkan perintah diagnostik jaringan di terminal (ping, ipconfig, tracert, dan nslookup) untuk menguji koneksi dan jalur data.
-  4. Membangun simulasi koneksi dua jaringan LAN berbeda melalui satu Router di Cisco Packet Tracer hingga berhasil saling terhubung.
