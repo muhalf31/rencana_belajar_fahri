@@ -5,3 +5,4 @@ Rencana Belajar Day 1
   4. Mengenal lapisan model OSI (OSI Layer) dan cara kerja protokol jaringan seperti TCP/IP serta HTTP.
   5. Mempelajari konfigurasi jaringan nirkabel (Wi-Fi) dan dasar keamanan jaringan seperti firewall.
   6. Melakukan simulasi pembuatan topologi jaringan sederhana menggunakan perangkat lunak seperti Cisco Packet Tracer.
+      Perangkat lunak untuk merancang, menghubungkan perangkat (PC, Switch, Router), serta menguji konektivitas jaringan (ping) secara virtual sebelum diterapkan pada perangkat keras asli.
