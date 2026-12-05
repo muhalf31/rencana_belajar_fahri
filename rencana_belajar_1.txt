@@ -1,7 +1,10 @@
 Rencana Belajar Day 1
   1. Memahami konsep dasar jaringan komputer serta perbedaan jenis jaringan seperti LAN, MAN, dan WAN.
+      LAN, MAN, WAN: Pembagian jaringan berdasarkan luas area—LAN untuk satu gedung/rumah, MAN untuk satu kota, dan WAN untuk antarnegara/internet.
   2. Mengenal fungsi perangkat keras jaringan seperti router, switch, modem, dan kabel UTP.
   3. Mempraktikkan perintah dasar pengecekan koneksi di terminal seperti ping, ipconfig/ifconfig, dan tracert.
   4. Mengenal lapisan model OSI (OSI Layer) dan cara kerja protokol jaringan seperti TCP/IP serta HTTP.
+      OSI Layer: 7 lapisan standar yang memetakan alur pengiriman data dari kabel fisik hingga tampilan aplikasi di layar.
+      TCP/IP & HTTP: TCP/IP bertugas memecah dan mengalamatkan paket data agar sampai ke tujuan, sedangkan HTTP mengatur pertukaran halaman web antara browser dan server.
   5. Mempelajari konfigurasi jaringan nirkabel (Wi-Fi) dan dasar keamanan jaringan seperti firewall.
   6. Melakukan simulasi pembuatan topologi jaringan sederhana menggunakan perangkat lunak seperti Cisco Packet Tracer.
