@@ -3,3 +3,5 @@ Rencana Belajar Day 1
   2. Mengenal fungsi perangkat keras jaringan seperti router, switch, modem, dan kabel UTP.
   3. Mempelajari konsep alamat IP (IP Address), subnetting dasar, dan cara kerja DNS.
   4. Mempraktikkan perintah dasar pengecekan koneksi di terminal seperti ping, ipconfig/ifconfig, dan tracert.
+  5. Mengenal lapisan model OSI (OSI Layer) dan cara kerja protokol jaringan seperti TCP/IP serta HTTP.
+  6. Mempelajari konfigurasi jaringan nirkabel (Wi-Fi) dan dasar keamanan jaringan seperti firewall.
