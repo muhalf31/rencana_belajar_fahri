@@ -1,0 +1,5 @@
+Rencana Belajar Day 1
+  1. Memahami konsep dasar jaringan komputer serta perbedaan jenis jaringan seperti LAN, MAN, dan WAN.
+  2. Mengenal fungsi perangkat keras jaringan seperti router, switch, modem, dan kabel UTP.
+  3. Mempelajari konsep alamat IP (IP Address), subnetting dasar, dan cara kerja DNS.
+  4. Mempraktikkan perintah dasar pengecekan koneksi di terminal seperti ping, ipconfig/ifconfig, dan tracert.
